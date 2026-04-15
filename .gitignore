@@ -1,0 +1,13 @@
+# Model checkpoints (too large for GitHub)
+checkpoints/*.pth
+
+# Executed notebooks
+*_executed.ipynb
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
